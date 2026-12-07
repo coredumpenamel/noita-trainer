@@ -1,0 +1,7 @@
+{
+  "package": "noita-trainer",
+  "target": "Noita",
+  "version": "v1.3.2",
+  "arch": "x86_64",
+  "salt": "d21a29"
+}
